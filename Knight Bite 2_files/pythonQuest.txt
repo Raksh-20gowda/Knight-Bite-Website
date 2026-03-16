@@ -1,0 +1,136 @@
+1. Extract Only Vowels or Digits or Both
+Q1: Given the string 'hello world 123 haii', extract only the vowels and digits in order.
+A1: 'eoo123aii'
+
+
+Q2: Given the string 'hello world 123 haii', extract only the vowels and digits, preserving spaces between words.
+A2: 'eo o 123 aii'
+
+Q3: Given the string 'hello world 123 haii', extract only the vowels, preserving spaces between words, and exclude digits.
+A3: 'eo o aii'
+
+2. Remove Specific Characters (e.g. vowels)
+Q4: Given the string 'hello world 123 haii', remove all vowels.
+A4: 'hll world haii'
+
+Q5: Given the string 'hello world',
+
+Output 1: Remove vowels
+Output 2: Extract vowels
+A5:
+'hll wrld'
+
+'eoo'
+
+3. Extract and Separate Vowels, Consonants, Digits, and Special Characters
+Q6: Given the string '12hello3 4world4', extract:
+
+Only consonants
+
+Only vowels
+
+Only digits
+A6:
+
+'hll wrld'
+
+'eoo'
+
+'12344'
+
+Q7: Given the string '(*12hello3$ $4#world4*)', extract:
+
+Only consonants without spaces
+
+Only vowels
+
+Only digits
+
+Only special characters (preserve order and spacing)
+A7:
+
+'hllwrld'
+
+'eoo'
+
+'12344'
+
+'(*$ $#*)'
+
+4. Reverse and Mix
+Q8: Given the string '(*12hello3$ $4#world4*)', output a combined reverse of the elements:
+(consonants + vowels + digits + special chars) in reverse order, comma-separated
+A8:
+')*#$ $*(,44321,ooe,dlrwllh'
+
+Q9: Given the string '(*12hello3$ $4#world4*)', output elements as a comma-separated string:
+consonants, vowels, digits, specials
+A9:
+'hllwrld,eoo,12344,(*$ $#*)'
+
+Q10: Given the string '(*12hello3$ $4#world4*)', rearrange as:
+digits, consonants reversed, specials, vowels reversed
+A10:
+',hllwrld,)*#$ $*(’,eoo,44321’
+
+Q11: Given the string '(*12hello3$ $4#world4*)', output combined reversed string:
+A11: 'dlrwllh)*#$ $*(ooe44321'
+
+5. Case & Special Formatting
+Q12: Given the string 'HELLOWORLD', convert to lowercase and replace vowels with *, e with $:
+A12: 'h$ll*w*rld'
+
+Q13: Given the string '123HELLO WORLD456', remove vowels and return digits first:
+A13: 'hllwrld21' (assumes digits reversed at end)
+
+Q14: Given the string '123HELLO WORLD456', convert only vowels to lowercase and keep others uppercase:
+A14: '123hEllO wOrld456'
+
+Q15: Given the string '123HELLO WORLD456', reverse digits and maintain original case with spacing:
+A15: '321hEllO wOrld654'
+
+Q16: Given the string '123HELLO WORLD456', replace consonants with *, keep vowels in uppercase, reverse digits:
+A16: '321*E**O *O***654'
+
+Q17: Given the string '123HELLO WORLD456', replace consonants with *, keep digits and vowels intact:
+A17: '123*E**O *O***456'
+
+Q18: Given the string 'HELLOWORLD', convert to lowercase and replace vowels with *, e with $:
+A18: 'h$ll*w*rld'
+
+6. Merge Two Strings Character by Character
+Q19: Given two strings 'abc' and 'xyz', merge them character by character:
+A19: 'axbycz'
+
+Q20: Given 'abc' and 'xyzw', merge character by character, append extras:
+A20: 'axbyczw'
+
+Q21: Given 'abcd' and 'xyz', merge character by character, append extras:
+A21: 'axbyczd'
+
+Q22: Given 'abc' and 'xyzwop', merge character by character, append extras:
+A22: 'axbyczwop'
+
+7. Interleave Letters and Digits
+Q23: Given 'abc123', interleave letters and digits:
+A23: 'a1b2c3'
+
+Q24: Given 'abc12', interleave as much as possible:
+A24: 'a1b2c'
+
+Q25: Given 'abc1234', interleave remaining digits at end:
+A25: 'a1b2c34'
+
+Q26: Given '1a2bc34', interleave only letters and digits:
+A26: 'a1b2c34'
+
+8. Count Occurrences of a Substring
+Q27: Given the string 'abcdnmpoijkl12yzabcd5', count occurrences of 'abcd':
+A27: 3
+
+9. Word Indexing / Labeling
+Q28: Given 'HAII HELLO', append word-wise index to each word’s characters:
+A28: 'HA1I2I3 HE4LLO5'
+
+Q29: Given 'HAII HELLO', number words, index letters in each word:
+A29: 'H1AII 2H3EL4L5O'
